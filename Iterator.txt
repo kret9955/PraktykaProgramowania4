@@ -1,0 +1,5 @@
+Iterator
+
+Problem: Masz kolekcję elementów (np. listę, drzewo, graf) i chcesz dać możliwość przeglądania jej elementów jeden po drugim, ale bez ujawniania na zewnątrz, jak ta kolekcja jest zbudowana pod spodem.
+
+Rozwiązanie: Należy stworzyć osobny obiekt zwany "Iteratorem". Jego jedynym zadaniem jest śledzenie aktualnej pozycji podczas przeglądania kolekcji. Posiada on metodę do pobrania następnego elementu . Sama kolekcja posiada jedynie metodę, która tworzy i zwraca ten iterator.
